@@ -1,15 +1,3 @@
-## System
-System 命名空间包含了定义数据类型、事件和事件处理程序等基本类；
-## System.Data
-System.Data 命名空间包含了提供数据访问功能的命名空间和类；
-## System.IO
-System.IO 命名空间包含了数据流读写相关功能的类；
-## System.Windows.Forms
-System.Windows.Forms 命名空间包含了Windows 窗体开发所需要的工具和窗体的类；
-基本上用不到就是了？
-## System.Web
-System.Web 命名空间包含了所有网站开发相关的命名空间和类。
-基本上用不到
 ## Microsoft.Csharp
 Microsoft.Csharp 包含支持用C#语言进行编译的代码
 ## Microsoft.Jscript
